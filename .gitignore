@@ -1,0 +1,9 @@
+﻿# Dataset (download from Kaggle, ~1.2 GB) and local environment
+data/
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.h5
+*.keras
+~$*
